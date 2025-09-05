@@ -1,6 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { PawPrint, QrCode, Users } from 'lucide-react';
+import { PawPrint, QrCode } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 
@@ -15,7 +15,7 @@ export default function Home() {
                 Connecting Paws, One Scan at a Time.
               </h1>
               <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                PetLink is a community-driven platform to protect and care for stray and sheltered animals. Create profiles, track medical history, and get help from the community.
+                CADPET is a community-driven platform to protect and care for stray and sheltered animals. Create profiles, track medical history, and get help from the community.
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Button asChild size="lg">
@@ -50,7 +50,7 @@ export default function Home() {
               </p>
             </div>
           </div>
-          <div className="mx-auto grid items-start gap-8 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-5xl lg:grid-cols-3">
+          <div className="mx-auto grid items-start gap-8 sm:max-w-4xl sm:grid-cols-2 md:gap-12 lg:max-w-5xl">
             <Card className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardHeader className="flex flex-row items-center gap-4">
                 <div className="rounded-full bg-primary/10 p-3">
@@ -71,17 +71,6 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <p>Each profile generates a unique link for a QR code. Engrave it on a collar so anyone can scan it to access the animal's info and provide help.</p>
-              </CardContent>
-            </Card>
-            <Card className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
-              <CardHeader className="flex flex-row items-center gap-4">
-                <div className="rounded-full bg-primary/10 p-3">
-                  <Users className="h-8 w-8 text-primary" />
-                </div>
-                <CardTitle className="font-headline">Community Updates</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p>Our AI-powered system allows the community to suggest updates to an animal's profile, ensuring information is always current and trustworthy.</p>
               </CardContent>
             </Card>
           </div>

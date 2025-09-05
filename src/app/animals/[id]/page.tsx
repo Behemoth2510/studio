@@ -6,7 +6,6 @@ import { Badge } from '@/components/ui/badge';
 import { cn } from '@/lib/utils';
 import { Heart, MapPin, QrCode, Shield, Stethoscope } from 'lucide-react';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
-import { UpdateSuggestion } from '@/components/UpdateSuggestion';
 
 type AnimalPageProps = {
   params: {
@@ -115,14 +114,11 @@ export default function AnimalPage({ params }: AnimalPageProps) {
             <QrCodeIcon/>
             <p className="mt-4 text-muted-foreground">Scan this animal's QR code collar to access this profile instantly.</p>
             <div className="mt-2 w-full rounded-md bg-muted px-3 py-2 text-sm font-mono break-all">
-                {`https://petlink.app${animal.qrCodeUrl}`}
+                {`https://cadpet.app${animal.qrCodeUrl}`}
             </div>
           </CardContent>
         </Card>
       </div>
-      
-      <UpdateSuggestion />
-
     </div>
   );
 }

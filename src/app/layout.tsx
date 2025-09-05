@@ -6,7 +6,7 @@ import Footer from '@/components/Footer';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'PetLink',
+  title: 'CADPET',
   description: 'Connecting communities to care for animals in need.',
 };
 
