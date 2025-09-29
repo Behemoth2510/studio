@@ -17,7 +17,7 @@ export default function AnimalCard({ animal }: AnimalCardProps) {
         <div className="relative h-48 w-full">
           <Image
             src={animal.imageUrl}
-            alt={`Photo of ${animal.name}`}
+            alt={`Foto de ${animal.name}`}
             data-ai-hint="animal pet"
             fill
             className="object-cover transition-transform duration-300 group-hover:scale-105"
@@ -33,7 +33,7 @@ export default function AnimalCard({ animal }: AnimalCardProps) {
           <Badge
             variant="outline"
             className={cn(
-              animal.status === 'In Care'
+              animal.status === 'Abrigado'
                 ? 'border-green-300 bg-green-100 text-green-800'
                 : 'border-amber-300 bg-amber-100 text-amber-800'
             )}
@@ -44,11 +44,11 @@ export default function AnimalCard({ animal }: AnimalCardProps) {
           <Badge
             variant="outline"
             className={cn(
-              animal.temperament === 'Docile' &&
+              animal.temperament === 'Dócil' &&
                 'border-blue-300 bg-blue-100 text-blue-800',
-              animal.temperament === 'Hostile' &&
+              animal.temperament === 'Hostil' &&
                 'border-red-300 bg-red-100 text-red-800',
-              animal.temperament === 'Unknown' &&
+              animal.temperament === 'Desconhecido' &&
                 'border-gray-300 bg-gray-100 text-gray-800'
             )}
           >

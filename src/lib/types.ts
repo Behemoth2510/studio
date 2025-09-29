@@ -1,7 +1,7 @@
 export type MedicalRecord = {
   id: string;
   date: string;
-  type: 'Vaccination' | 'Deworming' | 'Flea Treatment' | 'Sterilization' | 'Other';
+  type: 'Vacinação' | 'Vermifugação' | 'Tratamento Antipulgas' | 'Esterilização' | 'Outro';
   notes: string;
   icon: React.ElementType;
 };
@@ -10,8 +10,8 @@ export type Animal = {
   id: string;
   name: string;
   breed: string;
-  temperament: 'Docile' | 'Hostile' | 'Unknown';
-  status: 'On Street' | 'In Care';
+  temperament: 'Dócil' | 'Hostil' | 'Desconhecido';
+  status: 'Na Rua' | 'Abrigado';
   imageUrl: string;
   qrCodeUrl: string;
   medicalHistory: MedicalRecord[];

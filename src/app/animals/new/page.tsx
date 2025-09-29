@@ -13,10 +13,10 @@ import { useForm } from 'react-hook-form';
 import { z } from 'zod';
 
 const formSchema = z.object({
-  name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
-  breed: z.string().min(2, { message: 'Breed must be at least 2 characters.' }),
-  temperament: z.enum(['Docile', 'Hostile', 'Unknown']),
-  status: z.enum(['On Street', 'In Care']),
+  name: z.string().min(2, { message: 'O nome deve ter pelo menos 2 caracteres.' }),
+  breed: z.string().min(2, { message: 'A raça deve ter pelo menos 2 caracteres.' }),
+  temperament: z.enum(['Dócil', 'Hostil', 'Desconhecido']),
+  status: z.enum(['Na Rua', 'Abrigado']),
   description: z.string().optional(),
 });
 
@@ -27,8 +27,8 @@ export default function NewAnimalPage() {
     defaultValues: {
       name: '',
       breed: '',
-      temperament: 'Unknown',
-      status: 'On Street',
+      temperament: 'Desconhecido',
+      status: 'Na Rua',
       description: '',
     },
   });
@@ -36,8 +36,8 @@ export default function NewAnimalPage() {
   function onSubmit(values: z.infer<typeof formSchema>) {
     console.log(values);
     toast({
-      title: 'Profile Created (Simulated)',
-      description: `A new profile for ${values.name} has been created. In a real app, this would be saved to a database.`,
+      title: 'Perfil Criado (Simulado)',
+      description: `Um novo perfil para ${values.name} foi criado. Em um aplicativo real, isso seria salvo em um banco de dados.`,
     });
     form.reset();
   }
@@ -48,10 +48,10 @@ export default function NewAnimalPage() {
         <CardHeader>
           <CardTitle className="font-headline flex items-center gap-2 text-3xl">
             <PawPrint className="text-primary h-8 w-8"/>
-            Register a New Animal
+            Registrar um Novo Animal
           </CardTitle>
           <CardDescription>
-            Fill out the form below to create a digital identity for an animal in need.
+            Preencha o formulário abaixo para criar uma identidade digital para um animal necessitado.
           </CardDescription>
         </CardHeader>
         <CardContent>
@@ -62,9 +62,9 @@ export default function NewAnimalPage() {
                 name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Animal's Name</FormLabel>
+                    <FormLabel>Nome do Animal</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g., Buddy" {...field} />
+                      <Input placeholder="ex: Buddy" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -75,9 +75,9 @@ export default function NewAnimalPage() {
                 name="breed"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Breed</FormLabel>
+                    <FormLabel>Raça</FormLabel>
                     <FormControl>
-                      <Input placeholder="e.g., Golden Retriever Mix" {...field} />
+                      <Input placeholder="ex: Vira-lata Caramelo" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -89,17 +89,17 @@ export default function NewAnimalPage() {
                   name="temperament"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Temperament</FormLabel>
+                      <FormLabel>Temperamento</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
                           <SelectTrigger>
-                            <SelectValue placeholder="Select temperament" />
+                            <SelectValue placeholder="Selecione o temperamento" />
                           </SelectTrigger>
                         </FormControl>
                         <SelectContent>
-                          <SelectItem value="Docile">Docile</SelectItem>
-                          <SelectItem value="Hostile">Hostile</SelectItem>
-                          <SelectItem value="Unknown">Unknown</SelectItem>
+                          <SelectItem value="Dócil">Dócil</SelectItem>
+                          <SelectItem value="Hostil">Hostil</SelectItem>
+                          <SelectItem value="Desconhecido">Desconhecido</SelectItem>
                         </SelectContent>
                       </Select>
                       <FormMessage />
@@ -111,16 +111,16 @@ export default function NewAnimalPage() {
                   name="status"
                   render={({ field }) => (
                     <FormItem>
-                      <FormLabel>Current Status</FormLabel>
+                      <FormLabel>Status Atual</FormLabel>
                       <Select onValueChange={field.onChange} defaultValue={field.value}>
                         <FormControl>
                           <SelectTrigger>
-                            <SelectValue placeholder="Select status" />
+                            <SelectValue placeholder="Selecione o status" />
                           </SelectTrigger>
                         </FormControl>
                         <SelectContent>
-                          <SelectItem value="On Street">On Street</SelectItem>
-                          <SelectItem value="In Care">In Care (NGO/Protector)</SelectItem>
+                          <SelectItem value="Na Rua">Na Rua</SelectItem>
+                          <SelectItem value="Abrigado">Abrigado (ONG/Protetor)</SelectItem>
                         </SelectContent>
                       </Select>
                       <FormMessage />
@@ -133,16 +133,16 @@ export default function NewAnimalPage() {
                 name="description"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Description</FormLabel>
+                    <FormLabel>Descrição</FormLabel>
                     <FormControl>
-                      <Textarea placeholder="Add any extra details, like appearance, location, or behavior." {...field} />
+                      <Textarea placeholder="Adicione detalhes extras, como aparência, localização ou comportamento." {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
                 )}
               />
               <Button type="submit" size="lg" className="w-full">
-                Create Profile
+                Criar Perfil
               </Button>
             </form>
           </Form>

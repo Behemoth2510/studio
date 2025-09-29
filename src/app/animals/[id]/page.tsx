@@ -40,7 +40,7 @@ export default function AnimalPage({ params }: AnimalPageProps) {
         <div className="relative h-96 w-full overflow-hidden rounded-lg shadow-lg">
           <Image
             src={animal.imageUrl}
-            alt={`Photo of ${animal.name}`}
+            alt={`Foto de ${animal.name}`}
             data-ai-hint="animal pet"
             fill
             className="object-cover"
@@ -56,15 +56,15 @@ export default function AnimalPage({ params }: AnimalPageProps) {
             <Badge
               variant="outline"
               className={cn('text-base',
-                animal.temperament === 'Docile' && 'border-blue-400 text-blue-800',
-                animal.temperament === 'Hostile' && 'border-red-400 text-red-800',
-                animal.temperament === 'Unknown' && 'border-gray-400 text-gray-800'
+                animal.temperament === 'Dócil' && 'border-blue-400 text-blue-800',
+                animal.temperament === 'Hostil' && 'border-red-400 text-red-800',
+                animal.temperament === 'Desconhecido' && 'border-gray-400 text-gray-800'
               )}
             >
               <Shield className={cn('mr-2 h-4 w-4',
-                animal.temperament === 'Docile' && 'text-blue-500',
-                animal.temperament === 'Hostile' && 'text-red-500',
-                animal.temperament === 'Unknown' && 'text-gray-500'
+                animal.temperament === 'Dócil' && 'text-blue-500',
+                animal.temperament === 'Hostil' && 'text-red-500',
+                animal.temperament === 'Desconhecido' && 'text-gray-500'
               )} /> {animal.temperament}
             </Badge>
           </div>
@@ -75,16 +75,16 @@ export default function AnimalPage({ params }: AnimalPageProps) {
       <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
         <Card>
           <CardHeader>
-            <CardTitle className="font-headline flex items-center gap-2"><Stethoscope/>Medical History</CardTitle>
+            <CardTitle className="font-headline flex items-center gap-2"><Stethoscope/>Histórico Médico</CardTitle>
           </CardHeader>
           <CardContent>
             {animal.medicalHistory.length > 0 ? (
               <Table>
                 <TableHeader>
                   <TableRow>
-                    <TableHead>Type</TableHead>
-                    <TableHead>Date</TableHead>
-                    <TableHead>Notes</TableHead>
+                    <TableHead>Tipo</TableHead>
+                    <TableHead>Data</TableHead>
+                    <TableHead>Notas</TableHead>
                   </TableRow>
                 </TableHeader>
                 <TableBody>
@@ -101,18 +101,18 @@ export default function AnimalPage({ params }: AnimalPageProps) {
                 </TableBody>
               </Table>
             ) : (
-              <p className="text-muted-foreground">No medical records available.</p>
+              <p className="text-muted-foreground">Nenhum registro médico disponível.</p>
             )}
           </CardContent>
         </Card>
 
         <Card>
           <CardHeader>
-            <CardTitle className="font-headline flex items-center gap-2"><QrCode/>Digital ID</CardTitle>
+            <CardTitle className="font-headline flex items-center gap-2"><QrCode/>ID Digital</CardTitle>
           </CardHeader>
           <CardContent className="flex flex-col items-center justify-center text-center">
             <QrCodeIcon/>
-            <p className="mt-4 text-muted-foreground">Scan this animal's QR code collar to access this profile instantly.</p>
+            <p className="mt-4 text-muted-foreground">Escaneie o código QR da coleira deste animal para acessar este perfil instantaneamente.</p>
             <div className="mt-2 w-full rounded-md bg-muted px-3 py-2 text-sm font-mono break-all">
                 {`https://cadpet.app${animal.qrCodeUrl}`}
             </div>

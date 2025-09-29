@@ -17,12 +17,12 @@ export default function Header() {
             href="/animals"
             className="transition-colors hover:text-foreground/80 text-foreground/60"
           >
-            Animals
+            Animais
           </Link>
         </nav>
         <div className="flex flex-1 items-center justify-end space-x-4">
           <Button asChild>
-            <Link href="/animals/new">Register Animal</Link>
+            <Link href="/animals/new">Registrar Animal</Link>
           </Button>
         </div>
       </div>

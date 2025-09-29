@@ -12,24 +12,24 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-8 md:grid-cols-2">
             <div className="flex flex-col items-start space-y-6">
               <h1 className="font-headline text-4xl font-bold tracking-tighter text-primary sm:text-5xl md:text-6xl">
-                Connecting Paws, One Scan at a Time.
+                Conectando Patas, Uma Digitalização de Cada Vez.
               </h1>
               <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                CADPET is a community-driven platform to protect and care for stray and sheltered animals. Create profiles, track medical history, and get help from the community.
+                CADPET é uma plataforma comunitária para proteger e cuidar de animais de rua e abrigados. Crie perfis, acompanhe o histórico médico e obtenha ajuda da comunidade.
               </p>
               <div className="flex flex-col gap-4 sm:flex-row">
                 <Button asChild size="lg">
-                  <Link href="/animals">View Animals</Link>
+                  <Link href="/animals">Ver Animais</Link>
                 </Button>
                 <Button asChild size="lg" variant="outline">
-                  <Link href="/animals/new">Register an Animal</Link>
+                  <Link href="/animals/new">Registrar um Animal</Link>
                 </Button>
               </div>
             </div>
             <div className="relative h-64 w-full overflow-hidden rounded-xl md:h-96">
                 <Image
                   src="https://picsum.photos/600/400"
-                  alt="Happy dog running in a field"
+                  alt="Cachorro feliz correndo em um campo"
                   data-ai-hint="happy dog"
                   fill
                   className="object-cover"
@@ -44,9 +44,9 @@ export default function Home() {
         <div className="container mx-auto space-y-12 px-4 md:px-6">
           <div className="flex flex-col items-center justify-center space-y-4 text-center">
             <div className="space-y-2">
-              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">How It Works</h2>
+              <h2 className="font-headline text-3xl font-bold tracking-tighter sm:text-5xl">Como Funciona</h2>
               <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-                A simple yet powerful platform to give every animal a digital identity and a community of guardians.
+                Uma plataforma simples e poderosa para dar a cada animal uma identidade digital e uma comunidade de guardiões.
               </p>
             </div>
           </div>
@@ -56,10 +56,10 @@ export default function Home() {
                 <div className="rounded-full bg-primary/10 p-3">
                   <PawPrint className="h-8 w-8 text-primary" />
                 </div>
-                <CardTitle className="font-headline">Animal Profiles</CardTitle>
+                <CardTitle className="font-headline">Perfis de Animais</CardTitle>
               </CardHeader>
               <CardContent>
-                <p>Create detailed profiles for animals, including their name, breed, temperament, location, and medical history. Every detail helps in providing better care.</p>
+                <p>Crie perfis detalhados para animais, incluindo nome, raça, temperamento, localização e histórico médico. Cada detalhe ajuda a fornecer um cuidado melhor.</p>
               </CardContent>
             </Card>
             <Card className="h-full transform transition-transform duration-300 hover:scale-105 hover:shadow-xl">
@@ -67,10 +67,10 @@ export default function Home() {
                 <div className="rounded-full bg-primary/10 p-3">
                   <QrCode className="h-8 w-8 text-primary" />
                 </div>
-                <CardTitle className="font-headline">QR Code Collars</CardTitle>
+                <CardTitle className="font-headline">Coleiras com QR Code</CardTitle>
               </CardHeader>
               <CardContent>
-                <p>Each profile generates a unique link for a QR code. Engrave it on a collar so anyone can scan it to access the animal's info and provide help.</p>
+                <p>Cada perfil gera um link único para um QR code. Grave-o em uma coleira para que qualquer pessoa possa escaneá-lo para acessar as informações do animal e fornecer ajuda.</p>
               </CardContent>
             </Card>
           </div>
